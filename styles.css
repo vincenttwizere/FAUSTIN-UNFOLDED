@@ -177,6 +177,13 @@ header {
     max-width: 620px;
 }
 
+@media (min-width: 901px) {
+    .hero-text {
+        position: relative;
+        left: -28px;
+    }
+}
+
 .hero-text h5 {
     margin-bottom: 10px;
     color: var(--muted);
@@ -190,8 +197,8 @@ header {
 
 .hero-text h1 {
     margin-bottom: 20px;
-    font-size: clamp(3rem, 7vw, 5.5rem);
-    line-height: 0.95;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    line-height: 1.05;
     letter-spacing: -0.055em;
 }
 
