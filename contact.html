@@ -17,10 +17,114 @@
         </nav>
     </header></div></div>
     <main class="content-sections">
-        <section class="content-section contact-section" id="contact" aria-labelledby="contact-title" tabindex="-1">
-            <p class="section-eyebrow">CONTACT</p><h1 class="section-title" id="contact-title">Connect with Faustin</h1>
-            <p>Faustin Rukundo</p><p>Rwanda</p>
-            <a class="contact-link" href="https://www.linkedin.com/in/faustin-rukundo-1267b8261/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+        <section class="content-section fr-contact-section" id="contact" aria-labelledby="contact-title" tabindex="-1">
+            <div class="fr-contact-header">
+                <p class="section-eyebrow">CONTACT</p>
+                <h1 class="section-title" id="contact-title">Let’s make meaningful progress together.</h1>
+                <p class="fr-contact-lead">Have a question, an idea, or an opportunity related to conservation and community impact? I’d welcome a conversation.</p>
+            </div>
+
+            <div class="fr-contact-layout">
+                <section class="fr-contact-card" aria-labelledby="fr-contact-card-title">
+                    <div class="fr-contact-card-intro">
+                        <span class="fr-contact-icon"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></span>
+                        <div>
+                            <h2 id="fr-contact-card-title">Send a message</h2>
+                            <p>Tell me how you would like to collaborate or what you would like to discuss.</p>
+                        </div>
+                    </div>
+
+                    <form class="fr-contact-form" id="contact-form">
+                        <div class="fr-form-row">
+                            <div class="fr-form-field">
+                                <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                                <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
+                            </div>
+                            <div class="fr-form-field">
+                                <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+                                <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com">
+                            </div>
+                        </div>
+
+                        <div class="fr-form-field">
+                            <label for="contact-topic">Topic <span aria-hidden="true">*</span></label>
+                            <select id="contact-topic" name="topic" required>
+                                <option value="" selected disabled>Select a topic</option>
+                                <option value="Wildlife and biodiversity">Wildlife and biodiversity</option>
+                                <option value="Research and learning">Research and learning</option>
+                                <option value="Community engagement">Community engagement</option>
+                                <option value="Environmental sustainability">Environmental sustainability</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="fr-form-field">
+                            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                            <textarea id="contact-message" name="message" required minlength="20" maxlength="1500" rows="6" placeholder="Share a brief overview of your idea or request..."></textarea>
+                            <span class="fr-field-help">Minimum 20 characters</span>
+                        </div>
+
+                        <button class="fr-form-submit" type="submit">
+                            <span>Prepare message</span>
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+
+                        <p class="fr-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+                        <div class="fr-form-result" id="contact-form-result" hidden>
+                            <p>Your message is ready. Copy it, then send it through LinkedIn.</p>
+                            <button class="fr-copy-button" id="contact-copy-button" type="button">
+                                <i class="fa-solid fa-copy" aria-hidden="true"></i>
+                                Copy message
+                            </button>
+                            <a href="https://www.linkedin.com/in/faustin-rukundo-1267b8261/" target="_blank" rel="noopener noreferrer">
+                                Open LinkedIn
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="fr-contact-topics" aria-labelledby="fr-contact-topics-title">
+                    <p class="section-eyebrow">POTENTIAL COLLABORATION</p>
+                    <h2 id="fr-contact-topics-title">What we could work on</h2>
+                    <div class="fr-contact-topic-list">
+                        <article class="fr-contact-topic">
+                            <span class="fr-contact-topic-icon"><i class="fa-solid fa-binoculars" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Wildlife and biodiversity</h3>
+                                <p>Exchange ideas and contribute to efforts that support wildlife and healthy ecosystems.</p>
+                            </div>
+                        </article>
+                        <article class="fr-contact-topic">
+                            <span class="fr-contact-topic-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Research and learning</h3>
+                                <p>Discuss environmental research, field learning, and evidence-informed approaches.</p>
+                            </div>
+                        </article>
+                        <article class="fr-contact-topic">
+                            <span class="fr-contact-topic-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Community engagement</h3>
+                                <p>Explore inclusive ways to bring people together around conservation and sustainability.</p>
+                            </div>
+                        </article>
+                        <article class="fr-contact-topic">
+                            <span class="fr-contact-topic-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+                            <div>
+                                <h3>Environmental sustainability</h3>
+                                <p>Share practical ideas for caring for natural resources and supporting lasting impact.</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <aside class="fr-contact-next" aria-label="More about Faustin">
+                <p>Want to learn more before reaching out?</p>
+                <a href="./about.html">Read about Faustin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                <a href="./certifications.html">View certifications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </aside>
         </section>
     </main>
     <footer class="fr-footer">
