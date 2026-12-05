@@ -41,6 +41,11 @@ button {
     margin: 0 auto;
 }
 
+.inner-page .hero-header,
+.inner-page .wrapper {
+    min-height: auto;
+}
+
 header {
     height: 112px;
     display: flex;
@@ -78,7 +83,7 @@ header {
     align-items: center;
 }
 
-.nav-container ul {
+.nav-container > ul {
     display: flex;
     align-items: center;
     gap: 34px;
@@ -110,12 +115,14 @@ header {
 }
 
 .nav-container ul li a:hover,
-.nav-container ul li a:focus-visible {
+.nav-container ul li a:focus-visible,
+.nav-container ul li a[aria-current="page"] {
     color: #fff;
 }
 
 .nav-container ul li a:hover::after,
-.nav-container ul li a:focus-visible::after {
+.nav-container ul li a:focus-visible::after,
+.nav-container ul li a[aria-current="page"]::after {
     transform: scaleX(1);
     transform-origin: left;
 }
@@ -297,7 +304,7 @@ header {
         justify-content: center;
     }
 
-    .nav-container ul {
+    .nav-container > ul {
         gap: 20px;
     }
 }
@@ -311,7 +318,7 @@ header {
         font-size: 1.05rem;
     }
 
-    .nav-container ul {
+    .nav-container > ul {
         display: none;
     }
 
@@ -581,7 +588,7 @@ header {
         position: relative;
     }
 
-    .nav-container.is-open ul {
+    .nav-container.is-open > ul {
         position: absolute;
         top: calc(100% + 16px);
         right: 0;
@@ -598,4 +605,19 @@ header {
         background: var(--surface);
         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
     }
+
+}
+
+.about-pages-label {
+    margin-top: 32px;
+}
+
+.about-link-card {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.about-link-card h2 {
+    font-size: 1rem;
+    line-height: 1.45;
 }

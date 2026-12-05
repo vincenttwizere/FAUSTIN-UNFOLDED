@@ -2,8 +2,6 @@ const navigation = document.querySelector(".nav-container");
 const toggleButton = document.querySelector(".toggletbn");
 
 if (navigation && toggleButton) {
-    const navigationLinks = navigation.querySelectorAll("a");
-
     const closeNavigation = () => {
         navigation.classList.remove("is-open");
         toggleButton.setAttribute("aria-expanded", "false");
@@ -14,7 +12,7 @@ if (navigation && toggleButton) {
         toggleButton.setAttribute("aria-expanded", String(isOpen));
     });
 
-    navigationLinks.forEach((link) => {
+    navigation.querySelectorAll("a").forEach((link) => {
         link.addEventListener("click", closeNavigation);
     });
 
