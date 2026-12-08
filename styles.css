@@ -2013,3 +2013,160 @@ header {
         transition: none;
     }
 }
+
+.about-page .about-disclosure-card {
+    display: block;
+    min-height: 0;
+    padding: 0;
+}
+
+.about-disclosure-card > summary {
+    min-height: 150px;
+    display: grid;
+    grid-template-columns: 46px minmax(0, 1fr) 32px;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.about-disclosure-card > summary::-webkit-details-marker {
+    display: none;
+}
+
+.about-disclosure-card > summary:focus-visible {
+    outline: 2px solid var(--about-accent);
+    outline-offset: -5px;
+    border-radius: 14px;
+}
+
+.about-card-title {
+    display: block;
+    color: #edf1e9;
+    font-size: 1.08rem;
+    font-weight: 650;
+    line-height: 1.35;
+}
+
+.about-disclosure-card .about-card-arrow {
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--about-border);
+    border-radius: 50%;
+    color: var(--about-accent);
+    font-size: 0.72rem;
+    transition: transform 180ms ease, background 180ms ease;
+}
+
+.about-disclosure-card[open] .about-card-arrow {
+    transform: rotate(180deg);
+    background: rgba(169, 216, 164, 0.1);
+}
+
+.about-card-details {
+    display: grid;
+    gap: 12px;
+    padding: 0 22px 22px;
+    border-top: 1px solid var(--about-border);
+    color: #c1cbbf;
+    font-size: 0.87rem;
+    line-height: 1.7;
+    animation: about-copy-in 220ms ease both;
+}
+
+.about-card-details > :first-child {
+    margin-top: 16px;
+}
+
+.about-card-details h3 {
+    color: #eff3eb;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.about-card-details strong {
+    color: #e4ecdf;
+}
+
+.about-card-institution {
+    color: var(--about-accent);
+    font-weight: 650;
+}
+
+.about-card-meta {
+    color: #aeb8ac;
+    font-size: 0.8rem;
+}
+
+.about-skill-details {
+    gap: 17px;
+}
+
+.about-skill-details > div {
+    display: grid;
+    gap: 3px;
+}
+
+.about-skill-details > div:first-child {
+    margin-top: 16px;
+}
+
+.about-interest-details {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 12px;
+}
+
+.about-interest-details > span {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.about-interest-details > span:first-child,
+.about-interest-details > span:nth-child(2) {
+    margin-top: 16px;
+}
+
+.about-interest-details i {
+    margin-top: 5px;
+    color: var(--about-accent);
+    font-size: 0.78rem;
+}
+
+@media (max-width: 620px) {
+    .about-page .about-disclosure-card {
+        min-height: 0;
+        padding: 0;
+    }
+
+    .about-disclosure-card > summary {
+        min-height: 116px;
+        grid-template-columns: 42px minmax(0, 1fr) 30px;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .about-card-details {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .about-interest-details {
+        grid-template-columns: 1fr;
+    }
+
+    .about-interest-details > span:nth-child(2) {
+        margin-top: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-disclosure-card .about-card-arrow,
+    .about-card-details {
+        transition: none;
+        animation: none;
+    }
+}
