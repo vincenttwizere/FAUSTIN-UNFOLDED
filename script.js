@@ -1,5 +1,53 @@
+const themeStorageKey = "faustin-unfolded-theme";
+const rootElement = document.documentElement;
+let currentTheme = "dark";
+
+try {
+    const savedTheme = window.localStorage.getItem(themeStorageKey);
+
+    if (savedTheme === "light" || savedTheme === "dark") {
+        currentTheme = savedTheme;
+    }
+} catch (error) {
+    console.warn("The saved theme preference could not be read.", error);
+}
+
+rootElement.dataset.theme = currentTheme;
+
 const navigation = document.querySelector(".nav-container");
 const toggleButton = document.querySelector(".toggletbn");
+
+if (navigation) {
+    const themeToggle = document.createElement("button");
+    const themeIcon = document.createElement("i");
+
+    themeToggle.type = "button";
+    themeToggle.className = "theme-toggle";
+    themeIcon.setAttribute("aria-hidden", "true");
+    themeToggle.append(themeIcon);
+
+    const updateThemeToggle = () => {
+        const nextTheme = currentTheme === "dark" ? "light" : "dark";
+        themeToggle.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
+        themeToggle.title = `Switch to ${nextTheme} theme`;
+        themeIcon.className = currentTheme === "dark" ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    };
+
+    updateThemeToggle();
+    navigation.insertBefore(themeToggle, toggleButton);
+
+    themeToggle.addEventListener("click", () => {
+        currentTheme = currentTheme === "dark" ? "light" : "dark";
+        rootElement.dataset.theme = currentTheme;
+        updateThemeToggle();
+
+        try {
+            window.localStorage.setItem(themeStorageKey, currentTheme);
+        } catch (error) {
+            console.warn("The theme preference could not be saved.", error);
+        }
+    });
+}
 
 if (navigation && toggleButton) {
     const closeNavigation = () => {
