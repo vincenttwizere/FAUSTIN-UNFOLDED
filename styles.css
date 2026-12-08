@@ -1197,6 +1197,76 @@ header {
     line-height: 1.8;
 }
 
+.fr-contact-methods {
+    width: min(100%, 560px);
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid rgba(95, 156, 255, 0.16);
+    border-radius: 16px;
+    background: var(--surface);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.16);
+}
+
+.fr-contact-method {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background 180ms ease;
+}
+
+.fr-contact-method + .fr-contact-method {
+    border-top: 1px solid #3a3f47;
+}
+
+.fr-contact-method:hover,
+.fr-contact-method:focus-visible {
+    background: rgba(95, 156, 255, 0.08);
+}
+
+.fr-contact-method-icon {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--accent);
+    background: #343e4c;
+    font-size: 1.2rem;
+}
+
+.fr-contact-method-copy {
+    min-width: 0;
+    flex: 1;
+    display: grid;
+    gap: 4px;
+}
+
+.fr-contact-method-copy strong {
+    font-size: 0.98rem;
+}
+
+.fr-contact-method-copy span {
+    overflow-wrap: anywhere;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.fr-contact-method-chevron {
+    color: var(--muted);
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.fr-contact-method:hover .fr-contact-method-chevron,
+.fr-contact-method:focus-visible .fr-contact-method-chevron {
+    transform: translateX(3px);
+    color: var(--accent);
+}
+
 .fr-contact-layout {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -1528,6 +1598,18 @@ header {
 
     .fr-contact-header {
         margin-bottom: 28px;
+    }
+
+    .fr-contact-method {
+        min-height: 74px;
+        gap: 12px;
+        padding: 12px 14px;
+    }
+
+    .fr-contact-method-icon {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
     }
 
     .fr-contact-card,

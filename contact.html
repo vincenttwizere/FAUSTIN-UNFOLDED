@@ -33,55 +33,40 @@
                             <p>Tell me how you would like to collaborate or what you would like to discuss.</p>
                         </div>
                     </div>
-
-                    <form class="fr-contact-form" id="contact-form">
-                        <div class="fr-form-row">
-                            <div class="fr-form-field">
-                                <label for="contact-name">Name <span aria-hidden="true">*</span></label>
-                                <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
-                            </div>
-                            <div class="fr-form-field">
-                                <label for="contact-email">Email <span aria-hidden="true">*</span></label>
-                                <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com">
-                            </div>
-                        </div>
-
-                        <div class="fr-form-field">
-                            <label for="contact-topic">Topic <span aria-hidden="true">*</span></label>
-                            <select id="contact-topic" name="topic" required>
-                                <option value="" selected disabled>Select a topic</option>
-                                <option value="Wildlife and biodiversity">Wildlife and biodiversity</option>
-                                <option value="Research and learning">Research and learning</option>
-                                <option value="Community engagement">Community engagement</option>
-                                <option value="Environmental sustainability">Environmental sustainability</option>
-                                <option value="Other">Other</option>
-                            </select>
-                        </div>
-
-                        <div class="fr-form-field">
-                            <label for="contact-message">Message <span aria-hidden="true">*</span></label>
-                            <textarea id="contact-message" name="message" required minlength="20" maxlength="1500" rows="6" placeholder="Share a brief overview of your idea or request..."></textarea>
-                            <span class="fr-field-help">Minimum 20 characters</span>
-                        </div>
-
-                        <button class="fr-form-submit" type="submit">
-                            <span>Prepare message</span>
-                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                        </button>
-
-                        <p class="fr-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
-                        <div class="fr-form-result" id="contact-form-result" hidden>
-                            <p>Your message is ready. Copy it, then send it through LinkedIn.</p>
-                            <button class="fr-copy-button" id="contact-copy-button" type="button">
-                                <i class="fa-solid fa-copy" aria-hidden="true"></i>
-                                Copy message
-                            </button>
-                            <a href="https://www.linkedin.com/in/faustin-rukundo-1267b8261/" target="_blank" rel="noopener noreferrer">
-                                Open LinkedIn
-                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </form>
+                    <nav class="fr-contact-methods" aria-label="Contact and social profiles">
+                <a class="fr-contact-method" href="https://wa.me/250780853532" target="_blank" rel="noopener noreferrer">
+                    <span class="fr-contact-method-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+                    <span class="fr-contact-method-copy">
+                        <strong>WhatsApp</strong>
+                        <span>+250 780 853 532</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-right fr-contact-method-chevron" aria-hidden="true"></i>
+                </a>
+                <a class="fr-contact-method" href="https://www.linkedin.com/in/faustin-rukundo-1267b8261/" target="_blank" rel="noopener noreferrer">
+                    <span class="fr-contact-method-icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
+                    <span class="fr-contact-method-copy">
+                        <strong>LinkedIn</strong>
+                        <span>Faustin Rukundo</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-right fr-contact-method-chevron" aria-hidden="true"></i>
+                </a>
+                <a class="fr-contact-method" href="https://www.facebook.com/rukundo.faustin.737" target="_blank" rel="noopener noreferrer">
+                    <span class="fr-contact-method-icon"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                    <span class="fr-contact-method-copy">
+                        <strong>Facebook</strong>
+                        <span>rukundo.faustin.737</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-right fr-contact-method-chevron" aria-hidden="true"></i>
+                </a>
+                <a class="fr-contact-method" href="https://www.instagram.com/rukundo_faustin_official/" target="_blank" rel="noopener noreferrer">
+                    <span class="fr-contact-method-icon"><i class="fa-brands fa-instagram" aria-hidden="true"></i></span>
+                    <span class="fr-contact-method-copy">
+                        <strong>Instagram</strong>
+                        <span>@rukundo_faustin_official</span>
+                    </span>
+                    <i class="fa-solid fa-chevron-right fr-contact-method-chevron" aria-hidden="true"></i>
+                </a>
+                    </nav>
                 </section>
 
                 <section class="fr-contact-topics" aria-labelledby="fr-contact-topics-title">
