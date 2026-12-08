@@ -26,6 +26,62 @@ if (navigation && toggleButton) {
 const revealElements = document.querySelectorAll("[data-fr-reveal]");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+const heroRoleText = document.querySelector(".hero-role-text");
+
+if (heroRoleText) {
+    const roles = [
+        "Entrepreneurial Leadership Graduate",
+        "Wildlife Conservation Enthusiast",
+        "Research & Community Engagement"
+    ];
+
+    let roleIndex = 0;
+    let characterIndex = roles[0].length;
+    let isDeleting = true;
+    let typingTimer;
+
+    const showAllRoles = () => {
+        window.clearTimeout(typingTimer);
+        heroRoleText.textContent = roles.join(" | ");
+    };
+
+    const typeRole = () => {
+        const role = roles[roleIndex];
+        heroRoleText.textContent = role.slice(0, characterIndex);
+
+        if (!isDeleting && characterIndex === role.length) {
+            isDeleting = true;
+            typingTimer = window.setTimeout(typeRole, 1400);
+            return;
+        }
+
+        if (isDeleting && characterIndex === 0) {
+            isDeleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+        }
+
+        characterIndex += isDeleting ? -1 : 1;
+        typingTimer = window.setTimeout(typeRole, isDeleting ? 35 : 65);
+    };
+
+    if (prefersReducedMotion.matches) {
+        showAllRoles();
+    } else {
+        typingTimer = window.setTimeout(typeRole, 1400);
+    }
+
+    prefersReducedMotion.addEventListener("change", (event) => {
+        if (event.matches) {
+            showAllRoles();
+        } else {
+            roleIndex = 0;
+            characterIndex = 0;
+            isDeleting = false;
+            typingTimer = window.setTimeout(typeRole, 65);
+        }
+    });
+}
+
 if (revealElements.length && "IntersectionObserver" in window && !prefersReducedMotion.matches) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach((entry) => {

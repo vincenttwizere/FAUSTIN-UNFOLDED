@@ -194,19 +194,44 @@ header {
 .hero-text h5 {
     margin-bottom: 10px;
     color: var(--muted);
-    font-size: clamp(1rem, 2vw, 1.15rem);
+    font-size: clamp(0.82rem, 1.5vw, 1rem);
     font-weight: 500;
+    text-transform: uppercase;
 }
 
-.hero-text .highlight {
+.hero-role-text {
     color: var(--accent);
+}
+
+.hero-role-text::after {
+    content: "";
+    display: inline-block;
+    height: 1em;
+    margin-left: 3px;
+    border-right: 2px solid currentColor;
+    vertical-align: -0.12em;
+    animation: hero-caret 750ms steps(2, start) infinite;
+}
+
+@keyframes hero-caret {
+    to {
+        visibility: hidden;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-role-text::after {
+        animation: none;
+        border-right: 0;
+    }
 }
 
 .hero-text h1 {
     margin-bottom: 20px;
-    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-size: clamp(1.35rem, 2.5vw, 1.9rem);
     line-height: 1.05;
     letter-spacing: -0.055em;
+    text-transform: uppercase;
 }
 
 .hero-text p {
@@ -352,15 +377,6 @@ header {
     .btn {
         width: 100%;
     }
-}
-
-.hero-pic .hero-placeholder {
-    width: 100%;
-    height: 100%;
-    display: grid;
-    place-items: center;
-    color: var(--accent);
-    font-size: clamp(5rem, 14vw, 8rem);
 }
 
 .btn-group .btn {
