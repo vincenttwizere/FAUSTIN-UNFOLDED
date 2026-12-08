@@ -11,6 +11,15 @@
     --surface: #22262d;
     --text: #f7f8fa;
     --muted: #b4bac5;
+    --page-gradient:
+        radial-gradient(circle at 78% 18%, rgba(95, 156, 255, 0.12), transparent 24rem),
+        linear-gradient(135deg, #1d2025 0%, var(--background) 100%);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--text);
 }
 
 body {
@@ -30,9 +39,7 @@ button {
     position: relative;
     min-height: 100vh;
     overflow: hidden;
-    background:
-        radial-gradient(circle at 78% 18%, rgba(95, 156, 255, 0.12), transparent 24rem),
-        linear-gradient(135deg, #1d2025 0%, var(--background) 100%);
+    background: var(--page-gradient);
 }
 
 .wrapper {
@@ -157,7 +164,7 @@ header {
 }
 
 .hero-pic {
-    flex: 0 0 clamp(270px, 30vw, 380px);
+    flex: 0 0 clamp(250px, 28vw, 350px);
     aspect-ratio: 1;
     border: 12px solid #343941;
     border-radius: 50%;
@@ -317,7 +324,7 @@ header {
 
     .hero-pic {
         flex-basis: auto;
-        width: clamp(220px, 48vw, 300px);
+        width: clamp(200px, 44vw, 270px);
     }
 
     .hero-text p {
@@ -357,7 +364,7 @@ header {
     }
 
     .hero-pic {
-        width: 210px;
+        width: 190px;
         border-width: 8px;
     }
 
@@ -387,7 +394,7 @@ header {
 }
 
 .content-sections {
-    background: var(--background);
+    background: var(--page-gradient);
 }
 
 .content-section {
@@ -521,6 +528,69 @@ header {
     color: var(--text);
 }
 
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 360px));
+    gap: 20px;
+    align-items: start;
+}
+
+.certificate-card {
+    overflow: hidden;
+    border: 1px solid rgba(95, 156, 255, 0.2);
+    border-radius: 14px;
+    background:
+        linear-gradient(145deg, rgba(95, 156, 255, 0.055), transparent 55%),
+        var(--surface);
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.18);
+}
+
+.certificate-image-link {
+    display: block;
+    background: #fff;
+}
+
+.certificate-image-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.certificate-details {
+    padding: 20px;
+}
+
+.certificate-issuer {
+    margin-bottom: 10px;
+    color: var(--accent);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.certificate-details h2 {
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    line-height: 1.35;
+}
+
+.certificate-details > p:not(.certificate-issuer) {
+    color: var(--muted);
+}
+
+.certificate-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-size: 0.9rem;
+}
+
+.certificate-date i {
+    color: var(--accent);
+}
+
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -639,7 +709,7 @@ header {
 }
 
 .fr-landing-content {
-    background: var(--background);
+    background: var(--page-gradient);
 }
 
 .fr-section {
@@ -1500,17 +1570,14 @@ header {
 }
 
 .about-page {
-    --about-accent: #a9d8a4;
-    --about-accent-bright: #c4e6b9;
-    --about-border: rgba(209, 229, 205, 0.14);
+    --about-accent: var(--accent);
+    --about-accent-bright: #a9c8ff;
+    --about-border: rgba(180, 186, 197, 0.14);
     --about-panel: rgba(255, 255, 255, 0.035);
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background:
-        radial-gradient(ellipse at 82% 9%, rgba(86, 128, 77, 0.18), transparent 34rem),
-        radial-gradient(ellipse at 8% 44%, rgba(79, 111, 77, 0.08), transparent 30rem),
-        #171b19;
+    background: var(--page-gradient);
 }
 
 .about-page .content-section {
@@ -1533,7 +1600,7 @@ header {
     height: 7px;
     border-radius: 50%;
     background: var(--about-accent);
-    box-shadow: 0 0 16px rgba(169, 216, 164, 0.65);
+    box-shadow: 0 0 16px rgba(95, 156, 255, 0.65);
 }
 
 .about-hero {
@@ -1566,7 +1633,7 @@ header {
 
 .about-lede {
     max-width: 580px;
-    color: #c2c9c1;
+    color: var(--muted);
     font-size: clamp(1.02rem, 1.5vw, 1.16rem);
     line-height: 1.8;
 }
@@ -1583,7 +1650,7 @@ header {
     padding: 8px 13px;
     border: 1px solid var(--about-border);
     border-radius: 999px;
-    color: #d3ddd0;
+    color: var(--text);
     background: rgba(255, 255, 255, 0.025);
     font-size: 0.78rem;
     letter-spacing: 0.035em;
@@ -1612,7 +1679,7 @@ header {
     padding: 0 21px;
     border: 1px solid var(--about-accent);
     border-radius: 999px;
-    color: #152014;
+    color: var(--background);
     background: var(--about-accent);
     font-size: 0.9rem;
     font-weight: 750;
@@ -1625,7 +1692,7 @@ header {
 }
 
 .about-text-link {
-    color: #d3ddd0;
+    color: var(--text);
     font-size: 0.88rem;
     font-weight: 650;
 }
@@ -1642,16 +1709,16 @@ header {
     justify-self: center;
     display: grid;
     place-items: center;
-    border: 1px solid rgba(198, 222, 187, 0.09);
+    border: 1px solid rgba(95, 156, 255, 0.09);
     border-radius: 50%;
     background:
-        radial-gradient(circle at 50% 50%, rgba(141, 181, 126, 0.15), transparent 47%),
+        radial-gradient(circle at 50% 50%, rgba(95, 156, 255, 0.15), transparent 47%),
         radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.035), transparent 70%);
 }
 
 .about-art-orbit {
     position: absolute;
-    border: 1px solid rgba(196, 230, 185, 0.19);
+    border: 1px solid rgba(169, 200, 255, 0.19);
     border-radius: 50%;
 }
 
@@ -1663,8 +1730,8 @@ header {
 
 .about-art-orbit-inner {
     inset: 22%;
-    border-color: rgba(196, 230, 185, 0.25);
-    box-shadow: 0 0 60px rgba(169, 216, 164, 0.08), inset 0 0 55px rgba(169, 216, 164, 0.06);
+    border-color: rgba(169, 200, 255, 0.25);
+    box-shadow: 0 0 60px rgba(95, 156, 255, 0.08), inset 0 0 55px rgba(95, 156, 255, 0.06);
 }
 
 .about-art-core {
@@ -1672,11 +1739,11 @@ header {
     aspect-ratio: 1;
     display: grid;
     place-items: center;
-    border: 1px solid rgba(204, 230, 194, 0.28);
+    border: 1px solid rgba(169, 200, 255, 0.28);
     border-radius: 50%;
     color: var(--about-accent-bright);
-    background: linear-gradient(145deg, rgba(115, 156, 100, 0.35), rgba(33, 48, 34, 0.86));
-    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.28), 0 0 48px rgba(169, 216, 164, 0.12);
+    background: linear-gradient(145deg, rgba(95, 156, 255, 0.35), rgba(34, 38, 45, 0.86));
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.28), 0 0 48px rgba(95, 156, 255, 0.12);
     font-size: clamp(3rem, 7vw, 5rem);
 }
 
@@ -1686,10 +1753,10 @@ header {
     align-items: center;
     gap: 9px;
     padding: 11px 15px;
-    border: 1px solid rgba(220, 237, 211, 0.16);
+    border: 1px solid rgba(180, 186, 197, 0.16);
     border-radius: 999px;
-    color: #e4ecdf;
-    background: rgba(28, 35, 29, 0.9);
+    color: var(--text);
+    background: rgba(34, 38, 45, 0.9);
     box-shadow: 0 10px 32px rgba(0, 0, 0, 0.2);
     font-size: 0.78rem;
     letter-spacing: 0.03em;
@@ -1717,7 +1784,7 @@ header {
     padding: 18px 20px;
     border: 1px solid var(--about-border);
     border-radius: 14px;
-    background: rgba(28, 34, 29, 0.94);
+    background: rgba(34, 38, 45, 0.94);
     box-shadow: 0 20px 48px rgba(0, 0, 0, 0.24);
 }
 
@@ -1731,7 +1798,7 @@ header {
 
 .about-art-note p {
     margin-top: 8px;
-    color: #f0f3ed;
+    color: var(--text);
     font-size: 0.88rem;
     font-weight: 600;
     line-height: 1.65;
@@ -1754,13 +1821,13 @@ header {
 .about-copy {
     max-width: none;
     gap: 20px;
-    color: #b7c0b6;
+    color: var(--muted);
     font-size: 1rem;
     line-height: 1.85;
 }
 
 .about-copy p:first-child {
-    color: #e0e7dc;
+    color: var(--text);
     font-size: 1.12rem;
 }
 
@@ -1779,7 +1846,7 @@ header {
 .about-heading-aside {
     max-width: 230px;
     padding-bottom: 4px;
-    color: #aeb8ac;
+    color: var(--muted);
     font-size: 0.86rem;
     line-height: 1.65;
 }
@@ -1814,7 +1881,7 @@ header {
 }
 
 .about-principle-title {
-    color: #edf1e9;
+    color: var(--text);
     font-size: clamp(1.05rem, 2vw, 1.35rem);
     font-weight: 620;
     letter-spacing: -0.025em;
@@ -1835,7 +1902,7 @@ header {
 
 .about-principle[open] summary > i {
     transform: rotate(45deg);
-    background: rgba(169, 216, 164, 0.1);
+    background: rgba(95, 156, 255, 0.1);
 }
 
 .about-principle summary:hover .about-principle-title,
@@ -1851,7 +1918,7 @@ header {
 .about-principle > p {
     max-width: 660px;
     padding: 0 50px 27px 73px;
-    color: #b7c0b6;
+    color: var(--muted);
     font-size: 0.95rem;
     line-height: 1.8;
     animation: about-copy-in 220ms ease both;
@@ -1883,8 +1950,8 @@ header {
 .about-page .about-link-card:hover,
 .about-page .about-link-card:focus-visible {
     transform: translateY(-5px);
-    border-color: rgba(169, 216, 164, 0.55);
-    background: rgba(169, 216, 164, 0.07);
+    border-color: rgba(95, 156, 255, 0.55);
+    background: rgba(95, 156, 255, 0.07);
 }
 
 .about-card-icon {
@@ -1892,10 +1959,10 @@ header {
     height: 44px;
     display: grid;
     place-items: center;
-    border: 1px solid rgba(169, 216, 164, 0.21);
+    border: 1px solid rgba(95, 156, 255, 0.21);
     border-radius: 12px;
     color: var(--about-accent);
-    background: rgba(169, 216, 164, 0.07);
+    background: rgba(95, 156, 255, 0.07);
     font-size: 1.05rem;
 }
 
@@ -1906,13 +1973,13 @@ header {
 }
 
 .about-card-copy h3 {
-    color: #edf1e9;
+    color: var(--text);
     font-size: 1.08rem;
     line-height: 1.35;
 }
 
 .about-card-arrow {
-    color: #aab5a8;
+    color: var(--muted);
     font-size: 0.85rem;
     transition: color 180ms ease, transform 180ms ease;
 }
@@ -2120,7 +2187,7 @@ header {
 
 .about-card-title {
     display: block;
-    color: #edf1e9;
+    color: var(--text);
     font-size: 1.08rem;
     font-weight: 650;
     line-height: 1.35;
@@ -2140,7 +2207,7 @@ header {
 
 .about-disclosure-card[open] .about-card-arrow {
     transform: rotate(180deg);
-    background: rgba(169, 216, 164, 0.1);
+    background: rgba(95, 156, 255, 0.1);
 }
 
 .about-card-details {
@@ -2148,7 +2215,7 @@ header {
     gap: 12px;
     padding: 0 22px 22px;
     border-top: 1px solid var(--about-border);
-    color: #c1cbbf;
+    color: var(--muted);
     font-size: 0.87rem;
     line-height: 1.7;
     animation: about-copy-in 220ms ease both;
@@ -2159,13 +2226,13 @@ header {
 }
 
 .about-card-details h3 {
-    color: #eff3eb;
+    color: var(--text);
     font-size: 0.95rem;
     line-height: 1.45;
 }
 
 .about-card-details strong {
-    color: #e4ecdf;
+    color: var(--text);
 }
 
 .about-card-institution {
@@ -2174,7 +2241,7 @@ header {
 }
 
 .about-card-meta {
-    color: #aeb8ac;
+    color: var(--muted);
     font-size: 0.8rem;
 }
 
