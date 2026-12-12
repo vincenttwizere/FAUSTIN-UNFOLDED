@@ -1,5 +1,8 @@
 # Faustin Rukundo - Professional Portfolio
 
+[![Project status](https://img.shields.io/badge/status-active_development-blue)](https://img.shields.io/badge/status-active_development-blue)
+[![License](https://img.shields.io/badge/license-not_yet_declared-lightgrey)](https://img.shields.io/badge/license-not_yet_declared-lightgrey)
+
 A responsive personal portfolio showcasing Faustin Rukundo's professional background, education, experience, certifications, conservation interests, and contact channels.
 
 The website is built with semantic HTML, modern CSS, and vanilla JavaScript. It requires no build tools or package installation and can be hosted on any static web host.
