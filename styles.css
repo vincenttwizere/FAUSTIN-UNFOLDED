@@ -1120,7 +1120,7 @@ header {
 .fr-footer-inner {
     width: min(1200px, calc(100% - 40px));
     margin: 0 auto;
-    padding: 64px 0 24px;
+    padding: 44px 0 16px;
 }
 
 .fr-footer-main {
@@ -1128,7 +1128,7 @@ header {
     grid-template-columns: minmax(0, 1.45fr) minmax(150px, 0.55fr) minmax(280px, 1fr);
     gap: clamp(32px, 6vw, 88px);
     align-items: start;
-    padding-bottom: 48px;
+    padding-bottom: 32px;
 }
 
 .fr-footer-brand {
@@ -1146,13 +1146,13 @@ header {
 .fr-footer-brand p,
 .fr-footer-connect > p {
     max-width: 390px;
-    margin-top: 18px;
+    margin-top: 12px;
     color: var(--muted);
-    line-height: 1.8;
+    line-height: 1.65;
 }
 
 .fr-footer-heading {
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     color: var(--text);
     font-size: 0.78rem;
     font-weight: 800;
@@ -1162,7 +1162,7 @@ header {
 
 .fr-footer-nav ul {
     display: grid;
-    gap: 10px;
+    gap: 6px;
     list-style: none;
 }
 
@@ -1209,7 +1209,7 @@ header {
 }
 
 .fr-footer-connect {
-    padding: 22px;
+    padding: 18px;
     border: 1px solid var(--border-soft);
     border-radius: 18px;
     background: rgba(255, 255, 255, 0.025);
@@ -1230,8 +1230,8 @@ header {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    margin-top: 16px;
-    padding: 11px 14px;
+    margin-top: 12px;
+    padding: 9px 14px;
     border: 1px solid var(--border);
     border-radius: 999px;
     color: var(--text);
@@ -1253,7 +1253,7 @@ header {
 }
 
 .fr-footer-actions {
-    margin-top: 14px;
+    margin-top: 10px;
 }
 
 .fr-footer-actions .btn {
@@ -1265,7 +1265,7 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    padding-top: 22px;
+    padding-top: 14px;
     border-top: 1px solid var(--border);
     color: var(--muted);
     font-size: 0.92rem;
@@ -1324,13 +1324,14 @@ header {
 @media (max-width: 560px) {
     .fr-footer-inner {
         width: min(100% - 32px, 1200px);
-        padding-top: 42px;
+        padding-top: 28px;
+        padding-bottom: 12px;
     }
 
     .fr-footer-main {
         grid-template-columns: 1fr;
-        gap: 30px;
-        padding-bottom: 30px;
+        gap: 24px;
+        padding-bottom: 20px;
     }
 
     .fr-footer-brand {
