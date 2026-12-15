@@ -2140,7 +2140,7 @@ header {
 .about-page .about-hero .section-title {
     max-width: 720px;
     margin: 20px 0 24px;
-    font-size: clamp(3rem, 6vw, 5.2rem);
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
     font-weight: 650;
     line-height: 0.99;
     letter-spacing: -0.07em;
@@ -2542,7 +2542,7 @@ header {
     }
 
     .about-page .about-hero .section-title {
-        font-size: clamp(2.8rem, 6vw, 4rem);
+        font-size: clamp(2.5rem, 5.5vw, 3.6rem);
     }
 
     .about-hero-art {
@@ -2588,7 +2588,7 @@ header {
 
     .about-page .about-hero .section-title {
         margin-top: 16px;
-        font-size: clamp(2.8rem, 12vw, 4rem);
+        font-size: clamp(2.4rem, 11vw, 3.2rem);
     }
 
     .about-lede {
@@ -2831,5 +2831,73 @@ header {
     .about-card-details {
         transition: none;
         animation: none;
+    }
+}
+
+/* Consistent heading hierarchy across all pages */
+h1,
+.section-title,
+.about-page .about-hero .section-title,
+.about-page .section-title {
+    font-size: clamp(2.75rem, 5vw, 3.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+
+h2,
+.fr-section-heading h2,
+.fr-cta > h2,
+.fr-contact-topics > h2,
+.about-section-heading .section-title {
+    font-size: clamp(2rem, 3.5vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+}
+
+h3,
+.fr-focus-copy h3,
+.fr-card h3,
+.timeline-item h3,
+.education-item h3,
+.skill-group h3,
+.certificate-details h2,
+.interest-card h3,
+.about-card-copy h3,
+.about-card-details h3,
+.fr-contact-topic h3 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+}
+
+@media (max-width: 620px) {
+    h1,
+    .section-title,
+    .about-page .about-hero .section-title,
+    .about-page .section-title {
+        font-size: clamp(2.25rem, 10vw, 2.75rem);
+        line-height: 1.05;
+    }
+
+    h2,
+    .fr-section-heading h2,
+    .fr-cta > h2,
+    .fr-contact-topics > h2,
+    .about-section-heading .section-title {
+        font-size: clamp(1.85rem, 8vw, 2.25rem);
+    }
+
+    h3,
+    .fr-focus-copy h3,
+    .fr-card h3,
+    .timeline-item h3,
+    .education-item h3,
+    .skill-group h3,
+    .certificate-details h2,
+    .interest-card h3,
+    .about-card-copy h3,
+    .about-card-details h3,
+    .fr-contact-topic h3 {
+        font-size: 1.125rem;
     }
 }
